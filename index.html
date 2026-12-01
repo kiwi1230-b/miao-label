@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大脸喵标注平台</title>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/lobby.css">
+  <link rel="stylesheet" href="styles/video.css">
+  <link rel="stylesheet" href="styles/image.css">
+  <link rel="stylesheet" href="styles/text.css">
+  <link rel="stylesheet" href="styles/qc.css">
+</head>
+<body>
+  <main id="app"></main>
+  <dialog id="overlay" aria-labelledby="overlay-title"></dialog>
+  <div id="notifications" role="status" aria-live="polite"></div>
+  <input id="workbook-file" type="file" accept=".xlsx" hidden>
+  <script src="vendor/fflate-0.8.2.js"></script>
+  <script src="core/xml.js"></script>
+  <script src="core/workbook.js"></script>
+  <script src="core/fields.js"></script>
+  <script src="core/tags.js"></script>
+  <script src="core/project.js"></script>
+  <script src="core/storage.js"></script>
+  <script src="core/annotate.js"></script>
+  <script src="core/qc.js"></script>
+  <script src="core/qc-config.js"></script>
+  <script src="core/qc-lock.js"></script>
+  <script src="samples/video-demo.js"></script>
+  <script src="samples/image-demo.js"></script>
+  <script src="samples/text-demo.js"></script>
+  <script src="samples/qc-demo.js"></script>
+  <script src="ui/shared.js"></script>
+  <script src="ui/mapping.js"></script>
+  <script src="ui/workbench.js"></script>
+  <script src="ui/video.js"></script>
+  <script src="ui/image.js"></script>
+  <script src="ui/text.js"></script>
+  <script src="ui/qc.js"></script>
+  <script src="ui/main.js"></script>
+</body>
+</html>
