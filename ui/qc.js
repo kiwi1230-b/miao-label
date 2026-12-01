@@ -23,7 +23,7 @@
     }).join('');
     root.innerHTML = '<header class="nav"><a href="#/" class="brand-home">' + U.logo() + '</a><div class="nav-links"><a href="#/">我的项目</a>' +
       '<a href="#/qc" aria-current="page">质检中心</a><button data-qc="password">改密码</button></div><span class="sp"></span><button class="ghost" data-qc="demo">体验质检</button>' +
-      '<button class="pill" data-qc="import">导入标注结果</button><div class="avatar" title="小柯">柯</div></header>' +
+      '<button class="pill" data-qc="import">导入标注结果</button><div class="avatar" title="大脸喵">喵</div></header>' +
       '<div class="hero"><h1>质检中心<br><span>' + pending + ' 条</span>等待判定</h1><div class="stats">' +
       '<div class="stat hl"><b>' + judged + '</b><span>已判定</span></div><div class="stat"><b>' +
       (judged ? Math.round(1000 * passed / judged) / 10 + '%' : '—') + '</b><span>合格率</span></div><div class="stat"><b>' + rejected +

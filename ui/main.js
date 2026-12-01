@@ -58,8 +58,8 @@
       '</a><div class="nav-links"><a href="#/" aria-current="page">我的项目</a><a href="#/qc">质检中心</a>' +
       '<button data-lobby="library">标签库</button><button data-lobby="help">使用文档</button></div><span class="sp"></span>' +
       '<button class="ghost" data-lobby="demo">体验示例</button><button class="pill" data-lobby="import">导入 Excel</button>' +
-      '<div class="avatar" title="小柯">柯</div></header>' +
-      '<div class="hero"><h1>' + greeting + '，小柯<br>今天还有 <span>' + stats.left +
+      '<div class="avatar" title="大脸喵">喵</div></header>' +
+      '<div class="hero"><h1>' + greeting + '，大脸喵<br>今天还有 <span>' + stats.left +
       ' 条</span>等你标注</h1><div class="stats"><div class="stat hl"><b>' + stats.done +
       '</b><span>今日已完成</span></div><div class="stat"><b>' + esc(stats.rate) +
       '</b><span>平均速度</span></div><div class="stat"><b>' + stats.qcRate + '</b><span>质检合格率</span></div></div></div>' +
